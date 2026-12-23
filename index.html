@@ -24,7 +24,7 @@ function render(){
  let density=$('metric').value==='density',areas=Object.fromEntries(DATA.county_summary.map(r=>[r.county,r.land_sq_miles]));
  let scores=Object.fromEntries(DATA.counties.features.map(f=>{let n=f.properties.NAME;return [n,density?(counts[n]||0)/areas[n]*1000:(counts[n]||0)];}));
  let max=Math.max(1,...Object.values(scores)),mapped=data.filter(r=>r.proxy_town),mode=$('mode').value;
- $('status').textContent=mode==='town'?`${data.length} reports ${mapped.length} matched nearest-town references ${data.length-mapped.length} unmatched/ambiguous towns`:`${data.length} Colorado reports ${Object.keys(counts).length} counties with reports, ${counts.Park||0} Park County reports`;
+ $('status').textContent=mode==='town'?`${data.length} reports ${mapped.length} matched nearest-town references ${data.length-mapped.length} unmatched/ambiguous towns`:`${data.length} Colorado reports, ${Object.keys(counts).length} counties with reports, ${counts.Park||0} Park County reports`;
  $('localnote').textContent=mode!=='town'?'Counts describe published reports. Reports per land area describe spatial concentration.':'Town references are illustrative proxies. Bubble placement is NOT the encounter location.';
  $('max').textContent=density?max.toFixed(1):max;$('units').textContent=density?'reports/1,000 land sq mi':'reports per county';$('shapes').replaceChildren();$('points').replaceChildren();
  DATA.counties.features.forEach(f=>{let name=f.properties.NAME,n=counts[name]||0,polys=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
