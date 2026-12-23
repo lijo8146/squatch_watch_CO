@@ -1,0 +1,696 @@
+{
+  "pages": [
+    {
+      "url": "https://www.bfro.net/GDB/state_listing.asp?state=CO",
+      "retrieved_utc": "2026-12-22T22:06:18.681086+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Alamosa",
+      "retrieved_utc": "2026-12-22T22:06:19.448614+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Archuleta",
+      "retrieved_utc": "2026-12-22T22:06:20.192430+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Boulder",
+      "retrieved_utc": "2026-12-22T22:06:20.933224+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Chaffee",
+      "retrieved_utc": "2026-12-22T22:06:21.672854+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Clear+Creek",
+      "retrieved_utc": "2026-12-22T22:06:22.418181+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Conejos",
+      "retrieved_utc": "2026-12-22T22:06:23.154085+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Costilla",
+      "retrieved_utc": "2026-12-22T22:06:23.894764+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Custer",
+      "retrieved_utc": "2026-12-22T22:06:24.640731+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Delta",
+      "retrieved_utc": "2026-12-22T22:06:25.380736+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Dolores",
+      "retrieved_utc": "2026-12-22T22:06:26.108801+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Douglas",
+      "retrieved_utc": "2026-12-22T22:06:26.871251+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Eagle",
+      "retrieved_utc": "2026-12-22T22:06:27.613520+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=El+Paso",
+      "retrieved_utc": "2026-12-22T22:06:28.356000+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Fremont",
+      "retrieved_utc": "2026-12-22T22:06:30.923020+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Gunnison",
+      "retrieved_utc": "2026-12-22T22:06:31.646655+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Hinsdale",
+      "retrieved_utc": "2026-12-22T22:06:32.397796+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Huerfano",
+      "retrieved_utc": "2026-12-22T22:06:33.117840+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Jackson",
+      "retrieved_utc": "2026-12-22T22:06:33.865975+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Jefferson",
+      "retrieved_utc": "2026-12-22T22:06:34.611025+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=La+Plata",
+      "retrieved_utc": "2026-12-22T22:06:35.351420+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Lake",
+      "retrieved_utc": "2026-12-22T22:06:36.089854+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Larimer",
+      "retrieved_utc": "2026-12-22T22:06:36.822316+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Las+Animas",
+      "retrieved_utc": "2026-12-22T22:06:37.561271+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Mesa",
+      "retrieved_utc": "2026-12-22T22:06:38.347881+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Moffat",
+      "retrieved_utc": "2026-12-22T22:06:39.101769+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Montezuma",
+      "retrieved_utc": "2026-12-22T22:06:39.856246+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Montrose",
+      "retrieved_utc": "2026-12-22T22:06:40.588111+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Ouray",
+      "retrieved_utc": "2026-12-22T22:06:41.343860+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Park",
+      "retrieved_utc": "2026-12-22T22:06:42.088754+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Pitkin",
+      "retrieved_utc": "2026-12-22T22:06:42.840194+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Pueblo",
+      "retrieved_utc": "2026-12-22T22:06:43.589997+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Rio+Blanco",
+      "retrieved_utc": "2026-12-22T22:06:44.344993+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Routt",
+      "retrieved_utc": "2026-12-22T22:06:45.083530+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=San+Juan",
+      "retrieved_utc": "2026-12-22T22:06:45.822207+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Summit",
+      "retrieved_utc": "2026-12-22T22:06:46.572120+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Teller",
+      "retrieved_utc": "2026-12-22T22:06:47.323219+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_county_reports.asp?state=co&county=Weld",
+      "retrieved_utc": "2026-12-22T22:06:48.054153+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=348",
+      "retrieved_utc": "2026-12-22T22:06:48.782634+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=9018",
+      "retrieved_utc": "2026-12-22T22:06:49.512569+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=5586",
+      "retrieved_utc": "2026-12-22T22:06:50.268558+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1232",
+      "retrieved_utc": "2026-12-22T22:06:50.984273+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=78374",
+      "retrieved_utc": "2026-12-22T22:06:51.707788+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=13411",
+      "retrieved_utc": "2026-12-22T22:06:52.413812+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1228",
+      "retrieved_utc": "2026-12-22T22:06:53.155040+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=15273",
+      "retrieved_utc": "2026-12-22T22:06:53.892281+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=67551",
+      "retrieved_utc": "2026-12-22T22:06:54.624693+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=31939",
+      "retrieved_utc": "2026-12-22T22:06:55.360319+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1349",
+      "retrieved_utc": "2026-12-22T22:06:56.084115+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3606",
+      "retrieved_utc": "2026-12-22T22:06:56.812148+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=408",
+      "retrieved_utc": "2026-12-22T22:06:57.529816+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=27057",
+      "retrieved_utc": "2026-12-22T22:06:58.254662+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=24068",
+      "retrieved_utc": "2026-12-22T22:06:58.983428+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=19804",
+      "retrieved_utc": "2026-12-22T22:06:59.705745+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=23065",
+      "retrieved_utc": "2026-12-22T22:07:00.428856+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=407",
+      "retrieved_utc": "2026-12-22T22:07:01.170003+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1350",
+      "retrieved_utc": "2026-12-22T22:07:01.907489+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1352",
+      "retrieved_utc": "2026-12-22T22:07:02.667854+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1351",
+      "retrieved_utc": "2026-12-22T22:07:03.417890+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=34078",
+      "retrieved_utc": "2026-12-22T22:07:05.251942+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=26868",
+      "retrieved_utc": "2026-12-22T22:07:06.008909+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1353",
+      "retrieved_utc": "2026-12-22T22:07:06.745681+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=14814",
+      "retrieved_utc": "2026-12-22T22:07:07.481044+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=7827",
+      "retrieved_utc": "2026-12-22T22:07:08.206814+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6538",
+      "retrieved_utc": "2026-12-22T22:07:08.949282+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=12802",
+      "retrieved_utc": "2026-12-22T22:07:09.673247+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=880",
+      "retrieved_utc": "2026-12-22T22:07:10.389761+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1354",
+      "retrieved_utc": "2026-12-22T22:07:11.151223+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=39520",
+      "retrieved_utc": "2026-12-22T22:07:11.863280+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=27075",
+      "retrieved_utc": "2026-12-22T22:07:12.616404+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=10505",
+      "retrieved_utc": "2026-12-22T22:07:13.329525+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3636",
+      "retrieved_utc": "2026-12-22T22:07:14.033582+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1251",
+      "retrieved_utc": "2026-12-22T22:07:14.752187+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1355",
+      "retrieved_utc": "2026-12-22T22:07:15.488523+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=82711",
+      "retrieved_utc": "2026-12-22T22:07:16.208625+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=15278",
+      "retrieved_utc": "2026-12-22T22:07:16.939721+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6164",
+      "retrieved_utc": "2026-12-22T22:07:17.681034+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3710",
+      "retrieved_utc": "2026-12-22T22:07:18.416987+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3506",
+      "retrieved_utc": "2026-12-22T22:07:19.125979+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1359",
+      "retrieved_utc": "2026-12-22T22:07:19.834610+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=17767",
+      "retrieved_utc": "2026-12-22T22:07:20.569902+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1360",
+      "retrieved_utc": "2026-12-22T22:07:21.307824+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6737",
+      "retrieved_utc": "2026-12-22T22:07:22.045070+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1361",
+      "retrieved_utc": "2026-12-22T22:07:22.767753+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3185",
+      "retrieved_utc": "2026-12-22T22:07:23.471538+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=16038",
+      "retrieved_utc": "2026-12-22T22:07:24.191464+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6782",
+      "retrieved_utc": "2026-12-22T22:07:24.893737+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=2553",
+      "retrieved_utc": "2026-12-22T22:07:25.611875+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=81439",
+      "retrieved_utc": "2026-12-22T22:07:26.344908+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=69394",
+      "retrieved_utc": "2026-12-22T22:07:27.084448+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=14997",
+      "retrieved_utc": "2026-12-22T22:07:27.810450+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=2110",
+      "retrieved_utc": "2026-12-22T22:07:28.547569+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=4614",
+      "retrieved_utc": "2026-12-22T22:07:29.257075+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1760",
+      "retrieved_utc": "2026-12-22T22:07:29.977896+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3664",
+      "retrieved_utc": "2026-12-22T22:07:30.713661+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=5641",
+      "retrieved_utc": "2026-12-22T22:07:31.558277+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=84924",
+      "retrieved_utc": "2026-12-22T22:07:32.267607+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=46805",
+      "retrieved_utc": "2026-12-22T22:07:33.014673+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=45666",
+      "retrieved_utc": "2026-12-22T22:07:33.731138+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=7225",
+      "retrieved_utc": "2026-12-22T22:07:34.459753+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=25511",
+      "retrieved_utc": "2026-12-22T22:07:35.209108+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=26522",
+      "retrieved_utc": "2026-12-22T22:07:35.915287+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=12904",
+      "retrieved_utc": "2026-12-22T22:07:36.642676+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6785",
+      "retrieved_utc": "2026-12-22T22:07:37.362446+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=24194",
+      "retrieved_utc": "2026-12-22T22:07:38.096416+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3604",
+      "retrieved_utc": "2026-12-22T22:07:38.830692+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=2667",
+      "retrieved_utc": "2026-12-22T22:07:39.563309+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1363",
+      "retrieved_utc": "2026-12-22T22:07:40.297905+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1366",
+      "retrieved_utc": "2026-12-22T22:07:41.025453+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=62929",
+      "retrieved_utc": "2026-12-22T22:07:41.746301+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=57114",
+      "retrieved_utc": "2026-12-22T22:07:42.460770+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=49243",
+      "retrieved_utc": "2026-12-22T22:07:43.195432+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=44401",
+      "retrieved_utc": "2026-12-22T22:07:43.930681+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=26671",
+      "retrieved_utc": "2026-12-22T22:07:44.636010+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=30058",
+      "retrieved_utc": "2026-12-22T22:07:45.343596+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1367",
+      "retrieved_utc": "2026-12-22T22:07:46.064783+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=513",
+      "retrieved_utc": "2026-12-22T22:07:46.788297+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=5608",
+      "retrieved_utc": "2026-12-22T22:07:47.553849+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=14503",
+      "retrieved_utc": "2026-12-22T22:07:48.258794+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=20028",
+      "retrieved_utc": "2026-12-22T22:07:48.970001+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=16648",
+      "retrieved_utc": "2026-12-22T22:07:49.719223+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=7077",
+      "retrieved_utc": "2026-12-22T22:07:50.449385+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1368",
+      "retrieved_utc": "2026-12-22T22:07:51.181367+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=14243",
+      "retrieved_utc": "2026-12-22T22:07:51.916062+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=6755",
+      "retrieved_utc": "2026-12-22T22:07:52.667350+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3086",
+      "retrieved_utc": "2026-12-22T22:07:53.418918+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1075",
+      "retrieved_utc": "2026-12-22T22:07:54.152730+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=140",
+      "retrieved_utc": "2026-12-22T22:07:54.882841+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=60877",
+      "retrieved_utc": "2026-12-22T22:07:55.614996+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=46795",
+      "retrieved_utc": "2026-12-22T22:07:56.316422+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=64064",
+      "retrieved_utc": "2026-12-22T22:07:57.019827+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=35596",
+      "retrieved_utc": "2026-12-22T22:07:57.736105+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=63607",
+      "retrieved_utc": "2026-12-22T22:07:58.436329+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=22801",
+      "retrieved_utc": "2026-12-22T22:07:59.144578+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=4897",
+      "retrieved_utc": "2026-12-22T22:07:59.857788+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3112",
+      "retrieved_utc": "2026-12-22T22:08:00.560221+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=2493",
+      "retrieved_utc": "2026-12-22T22:08:01.303236+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=529",
+      "retrieved_utc": "2026-12-22T22:08:02.036787+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1237",
+      "retrieved_utc": "2026-12-22T22:08:02.778675+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1369",
+      "retrieved_utc": "2026-12-22T22:08:03.506435+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1370",
+      "retrieved_utc": "2026-12-22T22:08:04.224302+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=24696",
+      "retrieved_utc": "2026-12-22T22:08:04.931334+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=7036",
+      "retrieved_utc": "2026-12-22T22:08:05.652318+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3653",
+      "retrieved_utc": "2026-12-22T22:08:06.373717+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=470",
+      "retrieved_utc": "2026-12-22T22:08:07.103997+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1371",
+      "retrieved_utc": "2026-12-22T22:08:07.903580+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=13699",
+      "retrieved_utc": "2026-12-22T22:08:08.622424+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=23305",
+      "retrieved_utc": "2026-12-22T22:08:09.354861+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=16661",
+      "retrieved_utc": "2026-12-22T22:08:10.073019+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1373",
+      "retrieved_utc": "2026-12-22T22:08:10.792756+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=12576",
+      "retrieved_utc": "2026-12-22T22:08:11.508799+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1372",
+      "retrieved_utc": "2026-12-22T22:08:12.244913+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=32905",
+      "retrieved_utc": "2026-12-22T22:08:12.973112+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1374",
+      "retrieved_utc": "2026-12-22T22:08:13.705059+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=15630",
+      "retrieved_utc": "2026-12-22T22:08:14.440532+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=63153",
+      "retrieved_utc": "2026-12-22T22:08:15.159876+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=42602",
+      "retrieved_utc": "2026-12-22T22:08:15.886340+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3652",
+      "retrieved_utc": "2026-12-22T22:08:16.614161+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=15588",
+      "retrieved_utc": "2026-12-22T22:08:17.337474+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=41935",
+      "retrieved_utc": "2026-12-22T22:08:18.043984+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=5493",
+      "retrieved_utc": "2026-12-22T22:08:18.759855+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=3588",
+      "retrieved_utc": "2026-12-22T22:08:19.478982+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=819",
+      "retrieved_utc": "2026-12-22T22:08:20.199332+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=25552",
+      "retrieved_utc": "2026-12-22T22:08:20.924687+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1375",
+      "retrieved_utc": "2026-12-22T22:08:21.641676+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1376",
+      "retrieved_utc": "2026-12-22T22:08:22.393120+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=13441",
+      "retrieved_utc": "2026-12-22T22:08:23.123502+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=10533",
+      "retrieved_utc": "2026-12-22T22:08:23.837372+00:00"
+    },
+    {
+      "url": "https://www.bfro.net/GDB/show_report.asp?id=1377",
+      "retrieved_utc": "2026-12-22T22:08:24.574600+00:00"
+    }
+  ],
+  "articles_excluded": [
+    {
+      "county": "Hinsdale",
+      "url": "https://www.bfro.net/GDB/show_article.asp?id=329"
+    },
+    {
+      "county": "Pitkin",
+      "url": "https://www.bfro.net/GDB/show_article.asp?id=68"
+    },
+    {
+      "county": "Summit",
+      "url": "https://www.bfro.net/GDB/show_article.asp?id=330"
+    }
+  ],
+  "state_total_label": "134 total listings",
+  "method": "All linked Colorado county indexes; unique BFRO report IDs. A report is not necessarily an independent encounter."
+}
