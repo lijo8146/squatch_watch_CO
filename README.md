@@ -4,7 +4,7 @@
 
 ## Start exploring
 
-Open [the interactive map](colorado_bigfoot_map.html) in a browser. It starts on Park County and its 13 reports. Switch to all Colorado counties, compare counts with reports per land area, filter by class or encounter year, and follow links to the accounts. The report table is an alternative to selecting map features.
+Open [the interactive map](https://lijo8146.github.io/squatch_watch_CO/) in a browser. It starts on Park County and its 13 reports. Switch to all Colorado counties, compare counts with reports per land area, filter by class or encounter year, and follow links to the accounts. The report table is an alternative to selecting map features.
 
 The map is one file and works offline: no installation, accounts, map tiles, external libraries, or uploads. Clicking a BFRO link uses the internet.
 
